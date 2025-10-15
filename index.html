@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Cardo:ital,wght@0,400;0,700;1,400&family=Caveat:wght@400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=League+Spartan:wght@100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=TikTok+Sans:opsz,wght@12..36,300..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Tip calculator app</title>
+  </head>
+  <body class="tc">
+    <img src="./images/logo.svg" alt="logo" class="logo" />
+
+    <main class="wrap">
+      <section class="left">
+        <div class="fld">
+          <label for="bill" class="lbl">Bill</label>
+          <div class="in in-ico">
+            <img
+              src="./images/icon-dollar.svg"
+              alt="dollar icon"
+              aria-hidden="true"
+              class="ico"
+              id="dollar"
+            />
+            <input type="text" id="bill" class="ctrl" placeholder="0" />
+          </div>
+        </div>
+
+        <div class="fld">
+          <p id="select-tip" class="lbl">Select Tip %</p>
+          <div class="tips">
+            <button class="btn tbtn" data-tip="5">5%</button>
+            <button class="btn tbtn" data-tip="10">10%</button>
+            <button class="btn tbtn" data-tip="15">15%</button>
+            <button class="btn tbtn" data-tip="25">25%</button>
+            <button class="btn tbtn" data-tip="50">50%</button>
+            <input
+              type="text"
+              class="ctrl tcustom"
+              id="custom-tip"
+              placeholder="Custom"
+            />
+          </div>
+        </div>
+
+        <div class="fld">
+          <label for="people" class="lbl">Number of People</label>
+          <div class="in in-ico">
+            <img
+              src="./images/icon-person.svg"
+              alt=""
+              aria-hidden="true"
+              class="ico"
+            />
+            <input type="text" id="people" class="ctrl" placeholder="0" />
+          </div>
+        </div>
+      </section>
+
+      <div class="right card">
+        <div class="row">
+          <p class="r-lbl">Tip Amount <span class="sub">/ person</span></p>
+          <p class="val">
+            <img
+              src="./images/icon-dollar.svg"
+              alt=""
+              aria-hidden="true"
+              class="d"
+            />
+            <span id="tip-amt">0.00</span>
+          </p>
+        </div>
+
+        <div class="row">
+          <p class="r-lbl">Total <span class="sub">/ person</span></p>
+          <p class="val">
+            <img
+              src="./images/icon-dollar.svg"
+              alt=""
+              aria-hidden="true"
+              class="d"
+            />
+            <span id="tot-amt">0.00</span>
+          </p>
+        </div>
+
+        <button class="reset-button">RESET</button>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

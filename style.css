@@ -1,0 +1,256 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(185, 41%, 84%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 100vh;
+  font-family: Space Mono, sans-serif;
+}
+
+.logo {
+  margin-bottom: 70px;
+  width: 70px;
+}
+
+.wrap {
+  display: flex;
+  gap: 20px;
+  background-color: white;
+  max-width: 700px;
+  width: 700px;
+  height: 360px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.lbl {
+  font-size: 14px;
+  color: hsl(183, 100%, 15%);
+  margin-bottom: 15px;
+}
+
+.in {
+  position: relative;
+  margin-right: 60px;
+}
+
+#bill {
+  padding: 10px 20px;
+  width: 280px;
+  border-radius: 10px;
+  border: none;
+  background-color: hsl(189, 47%, 97%);
+  text-align: end;
+  font-size: 18px;
+}
+
+#dollar {
+  position: absolute;
+  left: 8px;
+  bottom: 10px;
+}
+
+.tips {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  width: 300px;
+}
+
+.btn {
+  padding: 10px;
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  width: 80px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background-color: hsl(185, 41%, 84%);
+  color: hsl(183, 100%, 15%);
+}
+
+.btn:active {
+  background-color: hsl(186, 14%, 43%);
+}
+
+#custom-tip {
+  background-color: hsl(189, 47%, 97%);
+  padding: 10px;
+  color: hsl(183, 100%, 15%);
+  border: none;
+  border-radius: 5px;
+  font-size: 17px;
+  width: 80px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  text-align: end;
+}
+
+.fld {
+  position: relative;
+}
+
+.ico {
+  position: absolute;
+  left: 8px;
+  bottom: 12px;
+}
+
+.ctrl {
+  padding: 10px 20px;
+  width: 280px;
+  border-radius: 10px;
+  border: none;
+  background-color: hsl(189, 47%, 97%);
+  text-align: end;
+  font-size: 18px;
+}
+
+.right {
+  background-color: hsl(183, 100%, 15%);
+  height: 310px;
+  width: 290px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  color: hsl(172, 67%, 45%);
+  border-radius: 10px;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+
+.r-lbl {
+  width: 88px;
+  font-size: 12px;
+  color: white;
+  margin-top: 10px;
+}
+
+.sub {
+  color: gray;
+}
+
+#tip-amt,
+#tot-amt {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.d {
+  width: 15px;
+}
+
+.reset-button {
+  border: none;
+  background-color: hsl(184, 14%, 56%);
+  color: hsl(186, 14%, 43%);
+  padding: 10px 0;
+  width: 240px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3 ease;
+}
+
+.reset-button:hover {
+  background-color: hsl(185, 41%, 84%);
+  color: hsl(183, 100%, 15%);
+}
+
+.reset-button:active {
+  background-color: hsl(172, 67%, 45%);
+}
+
+@media (max-width: 680px) {
+  .wrap {
+    flex-direction: column;
+    height: auto;
+    width: 100%;
+    max-width: 400px;
+    padding: 20px;
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
+  }
+
+  .logo {
+    margin: 40px 0;
+    width: 80px;
+  }
+
+  .left {
+    width: 100%;
+    align-items: stretch;
+    
+  }
+
+  .row {
+    gap: 100px;
+  }
+
+  #bill,
+  .ctrl {
+    width: 120%;
+    font-size: 16px;
+  }
+
+  .tips {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .btn,
+  #custom-tip {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .right {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    padding: 20px;
+    margin-top: 20px;
+  }
+
+  .reset-button {
+    width: 100%;
+    background-color: hsl(172, 67%, 45%);
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tips {
+    grid-template-columns: 1fr;
+  }
+
+  #bill,
+  .ctrl {
+    font-size: 14px;
+  }
+}
